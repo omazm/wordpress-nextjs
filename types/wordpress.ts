@@ -24,7 +24,7 @@ export interface WordPressPost {
   sticky: boolean;
   template: string;
   format: string;
-  meta: Record<string, unknown>[];
+  meta: Record<string, unknown>;
   categories: number[];
   tags: number[];
 }
@@ -55,5 +55,5 @@ export interface WordPressPage {
   comment_status: string;
   ping_status: string;
   template: string;
-  meta: Record<string, unknown>[];
+  meta: Record<string, unknown>;
 }
